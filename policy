@@ -1,0 +1,65 @@
+Privacy Policy — Plus90
+
+Last Updated: November 28, 2026
+
+App Name: Plus90
+
+Package ID: com.studio.plus90 (replace with your final package identifier)
+
+This Privacy Policy explains how Plus90 ("we," "our," or "us") handles information when you use the Plus90 mobile application ("the Game"). By installing or using the Game, you agree to the practices described in this policy.
+
+1. Information We Collect
+
+We do not require you to create a personal account with your name, email address, or password just to open the Game. However, through integrated services—specifically Firebase Analytics provided by Google—certain technical and usage information may be collected automatically when you play:
+
+App Activity & Usage Data: Interactions within the Game, such as screen views, session starts/durations, feature usage, and custom analytics events (for example, squad screen visits, pack-opening triggers, or tactical menu actions).
+
+Device & App Identifiers: Technical identifiers such as an App Instance ID or device/advertising identifiers, depending on device configuration, OS version, and privacy settings.
+
+App & Diagnostics Information: Basic technical details about your app version, operating system, and session behavior used to understand product performance.
+
+Approximate Location: Derived from your IP address during standard network requests to analytics servers; we do not request precise GPS location permissions for analytics.
+
+2. How We Use Information
+
+We use collected analytics information strictly to:
+
+Understand how players navigate menus, build squads, open packs, and engage with tactical features.
+
+Measure stability, session flow, and overall gameplay experience.
+
+Improve game balance, usability, and future updates.
+
+We do not sell your personal information to third parties.
+
+3. Third-Party Services & Data Sharing
+
+The Game uses Firebase Analytics (operated by Google LLC) to process usage telemetry. Data collected by Firebase Analytics is processed according to Google's privacy and data processing terms. If you enable additional services, ads, or backend features in future updates, this policy and your Google Play Data Safety declaration will be updated accordingly.
+
+4. Data Retention & Security
+
+Security in Transit: Network communications with analytics endpoints use encryption (HTTPS/TLS).
+
+Retention: Analytics data is retained according to our Firebase Analytics retention configuration and Google's standard retention periods.
+
+5. Children's Privacy
+
+The Game is not directed to young children under the minimum age of digital consent in their jurisdiction. If you are a parent or guardian and believe your child has provided information in a way that requires parental consent, please contact us so we can address it appropriately.
+
+6. Your Choices & Rights
+
+Depending on your device OS and region, you may have options to:
+
+Reset or limit device/advertising identifiers in your device settings.
+
+Request deletion or inquiries regarding data handling by contacting us using the details below.
+
+7. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time as Plus90 evolves. Any changes will be posted on this page with an updated "Last Updated" date.
+
+8. Contact Us
+
+If you have questions about this Privacy Policy or data practices for Plus90, contact us at:
+
+Email: support@your-domain.com (replace with your active support email)
